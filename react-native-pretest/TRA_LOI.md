@@ -141,7 +141,7 @@ Nhấn nút Xóa trên giao diện ứng dụng.
 ## THÔNG TIN NỘP BÀI
 
 - GitHub repository: https://github.com/DoTrungNgocBao/react-native-pretest
-- Commit khi hết giờ: aec92ec
+- Commit khi hết giờ: 89f82fd
 - Đã đưa App.js: Có
 - Đã đưa TRA_LOI.md: Có
 - Đã bổ sung README.md: Có
